@@ -2,8 +2,8 @@ const { test, expect} = require("@playwright/test")
 
 test('should be able to send a GET method request', async({request}) => {
   // Send GET request
-let response = await request.fetch("https://jsonplaceholder.typicode.com/posts", {
-  method: "get"  
+let response = await request.fetch("/posts", {
+  method: "get"
 })
 // Extract response data
 const status = response.status();
